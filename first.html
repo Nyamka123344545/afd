@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>For You</title>
+
+<style>
+:root{
+  --pink:#ffd6e7;
+  --lav:#e9ddff;
+  --white:#fffafc;
+  --text:#2b2b2b;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:system-ui,-apple-system,sans-serif;}
+
+body{
+  background: linear-gradient(180deg,var(--pink),var(--lav));
+  color:var(--text);
+  overflow-x:hidden;
+}
+
+/* scroll sections */
+.section{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  padding:24px;
+  text-align:center;
+  scroll-snap-align:start;
+}
+
+.container{
+  scroll-snap-type:y mandatory;
+  overflow-y:scroll;
+  height:100vh;
+}
+
+/* text */
+h1,h2{
+  font-size:clamp(24px,6vw,36px);
+  margin-bottom:12px;
+}
+
+p{
+  font-size:clamp(16px,4.5vw,20px);
+  max-width:90%;
+  line-height:1.4;
+}
+
+/* kitten gifs */
+.kitty{
+  width:140px;
+  max-width:40vw;
+  border-radius:16px;
+  margin:12px 0;
+  opacity:0.95;
+}
+
+/* cards */
+.card{
+  background:rgba(255,255,255,0.6);
+  padding:18px;
+  border-radius:18px;
+  margin:12px 0;
+  width:90%;
+  backdrop-filter:blur(8px);
+  animation:fade 0.8s ease;
+}
+
+@keyframes fade{
+  from{opacity:0;transform:translateY(10px);}
+  to{opacity:1;transform:translateY(0);}
+}
+
+/* buttons */
+.btn{
+  padding:16px 28px;
+  border:none;
+  border-radius:999px;
+  font-size:18px;
+  margin:10px;
+  cursor:pointer;
+  transition:0.2s;
+  touch-action:manipulation;
+}
+
+.yes{
+  background:#ff4d88;
+  color:white;
+}
+
+.no{
+  background:#ddd;
+}
+
+/* floating kitty */
+.float{
+  animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+  0%,100%{transform:translateY(0);}
+  50%{transform:translateY(-10px);}
+}
+
+/* confetti */
+.confetti{
+  position:fixed;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  width:180px;
+  height:180px;
+
+  pointer-events:none;
+  opacity:0;
+  transition:0.4s;
+}
+
+.confetti.show{
+  opacity:1;
+}
+
+/* final screen */
+.final{
+  display:none;
+  position:fixed;
+  inset:0;
+  background: linear-gradient(180deg,#ffd6e7,#e9ddff);
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:24px;
+  z-index:10;
+}
+
+.final.showFinal{
+  display:flex;
+}
+</style>
+</head>
+
+<body>
+
+<<img
+  class="confetti"
+  id="confetti"
+  src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExOWZzbjlmOWVvYWo4OXlhOGVhczhoNDk3bHBlaHluM2FtcDhwNGRldCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/TbRkubcqlgBksEqMv4/giphy.gif"
+  alt="confetti"
+/>
+<div class="container">
+
+<!-- 1 -->
+<section class="section">
+  <h1>I have something I really want to ask you…</h1>
+  <img class="kitty float" loading="lazy"
+       src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDVqbDN4NWd1Nm90MmE4ZDl1aW82NDRmcmo1aWdtaGJob2x1NTIwOCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/TjSPQgowhhJdHgvnwA/giphy.gif"
+       alt="sleepy kitten"/>
+  <p>Swipe down</p>
+</section>
+
+<!-- 2 -->
+<section class="section">
+
+  <h2>A letter I needed to write to you</h2>
+
+  <div class="card" style="text-align:left; max-width:600px;">
+
+    I don’t really know how to start this perfectly, so I’ll just be honest.
+
+    <br><br>
+
+    At first, I didn’t think much of it. Just normal conversations, normal days.  
+    But somehow, you started becoming part of my thoughts more often than I expected.
+
+    <br><br>
+
+    It was one sudden moment. i just fell for your eyes. I don’t know how to explain it, but it was like I suddenly saw you in a different light.
+    <br><br>
+
+   And i thought you  wouldnt even notice me, but you did. You noticed me in a way that made me feel special and seen. And that feeling just grew stronger over time.
+
+    <br><br>
+
+    You became someone I genuinely care about. Not because I wanted a teenage relationship, because i wanted to find someone to share my life with. And when I think about sharing my life, you are the first person that comes to mind.
+
+    <br><br>
+
+    I was scared to lose you.But i did because of that one lie. I know it was a mistake, and I regret it every day. I understand if you can’t forgive me, but I want you to know that I am truly sorry for hurting you. I never meant to cause you pain, and I wish I could take back what I did.
+    but now is different.This  time i wont lose you like i did before. We will marry and have a family together. I promise to always be honest with you, to communicate openly, and to work through any challenges that come our way. I want to build a future with you, and I am committed to making it work no matter what.
+
+    <br><br>
+
+    i am not perfect, but i am willing to learn and grow. I want to be a better person for you, and for us. I hope that we can move past this and build something beautiful together. You mean so much to me, and I don’t want to lose you over a mistake. Please forgive me, and let’s work on building a stronger relationship together.
+
+  </div>
+
+  <img class="kitty" loading="lazy"
+    src="https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif"/>
+
+</section>
+
+<section class="section">
+
+  <h2>Our future will be like this</h2>
+
+  <!-- GIF INSTEAD OF VIDEO -->
+  <img 
+    class="kitty" 
+    loading="lazy"
+    src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ2xsanQzd290dHdzNmUwbjBnYWNyajl1YjdvbmpiaGZtczFxc3pkayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/lKQlXQm5bBlMXoCCTX/giphy.gif"
+    alt="future gif"
+    style="width:90%; max-width:500px; border-radius:16px;"
+  />
+
+</section>
+
+<!-- 4 -->
+<section class="section">
+  <h2>Now the real question</h2>
+  <p style="font-size:22px;font-weight:600;">Will you be my girlfriend?</p>
+
+  <div>
+    <button class="btn yes" onclick="sayYes()">YES ❤️</button>
+    <button class="btn no" id="noBtn" onmouseover="moveNo()">NO 😢</button>
+  </div>
+
+  <img class="kitty" loading="lazy"
+       src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExcXlscmRvaXBmaWFmMXp3OTVnNHcycGVqaXlwdWd4enF2eXlobHZqaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/LpPGSvnauInWeQBwik/giphy.gif"/>
+</section>
+
+<section class="section final" id="final">
+
+  <h1>You just made me the happiest person alive ❤️</h1>
+
+  <img 
+    class="kitty"
+    loading="lazy"
+    src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZTVrOG9vdWhxYndjZnJvcGVlZG4zYzR0dGtpeW9wNnc0eGdmaGJqayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Ncn7y0xz7ZfAxEcEml/giphy.gif"
+    alt="celebration kitten"
+  />
+
+  <p>Thank you for saying yes</p>
+
+</section>
+<script>
+function sayYes() {
+  const confetti = document.getElementById('confetti');
+  if (confetti) confetti.classList.add('show');
+
+  const final = document.getElementById('final');
+  if (final) final.classList.add('showFinal');
+}
+
+function moveNo() {
+  const btn = document.getElementById('noBtn');
+  if (!btn) return;
+
+  const x = Math.random() * 60 - 30;
+  const y = Math.random() * 60 - 30;
+
+  btn.style.transform = `translate(${x}px, ${y}px) scale(0.9)`;
+}
+</script>
